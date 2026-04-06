@@ -1,3 +1,275 @@
-body { background-color: #fff3e0; }
+/* Mechanický Karneval - Website Styles */
+
+:root {
+    --primary-gold: #d4af37;
+    --primary-dark: #2d1b3d;
+    --secondary-brown: #8B4513;
+    --accent-orange: #FF6B35;
+    --text-light: #f0f0f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, #1a0f2e 100%);
+    color: var(--text-light);
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    z-index: 1000;
+    background: rgba(45, 27, 61, 0.98);
+    border-bottom: 3px solid var(--primary-gold);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-gold);
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-menu a:hover {
+    color: var(--primary-gold);
+    border-bottom: 2px solid var(--primary-gold);
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(139, 69, 19, 0.4) 0%, rgba(45, 27, 61, 0.9) 100%);
+    overflow: hidden;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: var(--primary-gold);
+    text-shadow: 0 0 30px var(--primary-gold);
+    animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%, 100% { text-shadow: 0 0 30px var(--primary-gold); }
+    50% { text-shadow: 0 0 60px var(--primary-gold); }
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    color: var(--accent-orange);
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    padding: 12px 40px;
+    font-size: 1rem;
+    background: var(--primary-gold);
+    color: #000;
+    border: 2px solid var(--primary-gold);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+
+.cta-button:hover {
+    background: var(--accent-orange);
+    border-color: var(--accent-orange);
+    transform: scale(1.05);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--primary-gold);
+}
+
+.about {
+    background: linear-gradient(180deg, rgba(139, 69, 19, 0.1) 0%, rgba(45, 27, 61, 0.1) 100%);
+    border-top: 2px solid var(--primary-gold);
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: rgba(212, 175, 55, 0.1);
+    border: 2px solid var(--primary-gold);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+    transform: translateY(-10px);
+}
+
+.card .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    color: var(--accent-orange);
+    margin-bottom: 1rem;
+}
+
+.story {
+    background: linear-gradient(180deg, rgba(45, 27, 61, 0.1) 0%, rgba(139, 69, 19, 0.1) 100%);
+    border-top: 2px solid var(--accent-orange);
+}
+
+.story-box {
+    background: rgba(212, 175, 55, 0.1);
+    border: 2px solid var(--primary-gold);
+    border-radius: 8px;
+    padding: 3rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.characters {
+    background: rgba(139, 69, 19, 0.05);
+}
+
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+
+.char-card {
+    background: rgba(212, 175, 55, 0.1);
+    border: 2px solid var(--secondary-brown);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.char-card:hover {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.3);
+    transform: translateY(-5px);
+}
+
+.char-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.char-card h3 {
+    color: var(--primary-gold);
+    margin-bottom: 0.5rem;
+}
+
+.role {
+    color: var(--accent-orange);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.arenas, .bosses, .mechanics {
+    background: rgba(212, 175, 55, 0.05);
+    border-top: 2px solid var(--primary-gold);
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.arena-item, .boss-card, .mech-box {
+    background: rgba(212, 175, 55, 0.1);
+    border: 1px solid var(--primary-gold);
+    border-radius: 6px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.arena-item:hover, .boss-card:hover, .mech-box:hover {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+    transform: translateY(-3px);
+}
+
+.cta-section {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(139, 69, 19, 0.1) 100%);
+    border-top: 3px solid var(--primary-gold);
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+footer {
+    background: rgba(45, 27, 61, 0.5);
+    border-top: 2px solid var(--primary-gold);
+    padding: 2rem 0;
+    text-align: center;
+}
+
+footer a {
+    color: var(--primary-gold);
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+footer a:hover {
+    color: var(--accent-orange);
+}
+
+@media (max-width: 768px) {
+    .nav-menu { gap: 1rem; }
+    .hero-content h1 { font-size: 2.5rem; }
+    section h2 { font-size: 2rem; }
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+}
 .hero { background: linear-gradient(135deg, #f57c00 0%, #ffb74d 100%); color: white; padding: 100px 0; }
 .book-card { margin-bottom: 20px; }
